@@ -35,7 +35,7 @@ CharacterManager/
 │               │   └── CharacterType.java
 │               │   └── CharacterManager.java
 │               └── view/
-│                   ├── AppThema.java
+│                   ├── AppTheme.java
 │                   └── MainWindow.java
 └── README.md
 ```
@@ -80,10 +80,10 @@ Alasan: Properti ini diimplementasikan untuk mempertahankan estetika jendela apl
 
 ## Screenshot Output (Sebelum vs Sesudah)
 Sebelum
-![alt text](<../Output Image/Screenshot (29).png>)
+![alt text](<../Output Image/Screenshot (33).png>)
 
 Sesudah
-![alt text](<../Output Image/Screenshot (34).png>)
+![alt text](<../Output Image/Screenshot (127).png>)
 
 Identitas Mahasiswa
 Nama Lengkap: Yugas Bintang Bimantara harefa

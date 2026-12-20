@@ -9,7 +9,7 @@ import javax.swing.border.Border;
 /**
  * Pusat gaya tampilan Character Manager.
  */
-public final class AppThema {
+public final class AppTheme {
 
     // ---------- Konstanta Mini-Challenge ----------
     public static final int HIGH_LEVEL_THRESHOLD = 5; // Batas level tinggi
@@ -29,7 +29,7 @@ public final class AppThema {
     // ---------- Border ----------
     public static final Border CARD_BORDER = BorderFactory.createEmptyBorder(8, 12, 8, 12);
 
-    private AppThema() { }
+    private AppTheme() { }
 
     public static Color colorFor(CharacterType type) {
         return switch (type) {

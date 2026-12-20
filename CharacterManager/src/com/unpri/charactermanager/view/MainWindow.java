@@ -30,7 +30,7 @@ public class MainWindow extends JFrame {
 
     private void initComponents() {
         mainPanel = new JPanel(new GridLayout(0, 1, 0, 8));
-        mainPanel.setBackground(AppThema.BG_MAIN);
+        mainPanel.setBackground(AppTheme.BG_MAIN);
         mainPanel.setBorder(BorderFactory.createEmptyBorder(16, 16, 16, 16));
 
         mainPanel.add(createTitleLabel());
@@ -44,8 +44,8 @@ public class MainWindow extends JFrame {
 
     private JLabel createTitleLabel() {
         JLabel lbl = new JLabel("Daftar Karakter (" + characterList.size() + ")", SwingConstants.CENTER);
-        lbl.setFont(AppThema.FONT_TITLE);
-        lbl.setForeground(AppThema.TEXT_MAIN);
+        lbl.setFont(AppTheme.FONT_TITLE);
+        lbl.setForeground(AppTheme.TEXT_MAIN);
         return lbl;
     }
 
@@ -53,17 +53,17 @@ public class MainWindow extends JFrame {
         String info = c.getName() + " | " + c.getType() + " | Level " + c.getLevel();
 
         JLabel lbl = new JLabel(info);
-        lbl.setBackground(AppThema.colorFor(c.getType()));
+        lbl.setBackground(AppTheme.colorFor(c.getType()));
         lbl.setOpaque(true);
-        lbl.setBorder(AppThema.CARD_BORDER);
+        lbl.setBorder(AppTheme.CARD_BORDER);
 
         // --- IMPLEMENTASI MINI-CHALLENGE ---
-        if (c.getLevel() >= AppThema.HIGH_LEVEL_THRESHOLD) {
-            lbl.setForeground(AppThema.GOLD);           // Teks emas
-            lbl.setFont(AppThema.FONT_BODY_BOLD);       // Teks tebal
+        if (c.getLevel() >= AppTheme.HIGH_LEVEL_THRESHOLD) {
+            lbl.setForeground(AppTheme.GOLD);           // Teks emas
+            lbl.setFont(AppTheme.FONT_BODY_BOLD);       // Teks tebal
         } else {
-            lbl.setForeground(AppThema.TEXT_LIGHT);      // Teks putih biasa
-            lbl.setFont(AppThema.FONT_BODY);            // Teks biasa
+            lbl.setForeground(AppTheme.TEXT_LIGHT);      // Teks putih biasa
+            lbl.setFont(AppTheme.FONT_BODY);            // Teks biasa
         }
 
         // --- FITUR TAMBAHAN 1: DISABLE LEVEL 1 ---
@@ -75,7 +75,7 @@ public class MainWindow extends JFrame {
 
         // --- FITUR TAMBAHAN 2: TOOLTIP DETAIL STATS ---
         String tooltipText = String.format("<html><b>%s</b> (%s)<br/>%s<br/>[ HP: %d | ATK: %d ]</html>",
-                c.getName(), c.getType(), AppThema.describe(c.getType()), c.getHitPoints(), c.getAttackPower());
+                c.getName(), c.getType(), AppTheme.describe(c.getType()), c.getHitPoints(), c.getAttackPower());
         lbl.setToolTipText(tooltipText);
 
         return lbl;
